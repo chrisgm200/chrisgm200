@@ -16,11 +16,11 @@ Building scalable backend solutions, designing intuitive user experiences, and e
 
 ## 🚀 About Me
 
-- 🎓 Software Engineering Student
-- 💻 Backend Developer focused on REST APIs using **Node.js, Express.js, Flask and Python**
-- 🧪 Experienced in **QA Automation** using **Supertest**
-- 🎨 UX/UI Designer with experience redesigning mobile and web applications
-- 📱 Worked on the **Beework** redesign project by creating user flows, wireframes and interactive prototypes
+- 🎓 Software Engineering Student.
+- 💻 Backend Developer focused on building REST APIs with **Node.js, Express.js, Flask and Python**.
+- 🧪 Experienced in **QA Automation** using **Supertest**.
+- 🎨 UX/UI Designer with experience redesigning mobile and web applications.
+- 📱 Worked on the **Beework** redesign project by creating user flows, wireframes and interactive prototypes in **Figma**.
 - 🌱 Currently learning:
   - Docker
   - Kubernetes
@@ -50,7 +50,7 @@ Building scalable backend solutions, designing intuitive user experiences, and e
 <img src="https://skillicons.dev/icons?i=react,nextjs"/>
 </p>
 
-### Database
+### Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,postgres"/>
@@ -74,23 +74,23 @@ Building scalable backend solutions, designing intuitive user experiences, and e
 
 ### Backend Developer & QA Automation Engineer
 
-- Designed and developed REST APIs using Express.js and Flask.
-- Created automated API tests using Supertest.
-- Built and maintained SQL databases.
-- Participated in requirement analysis and functional testing.
-- Worked closely with developers to improve software quality.
+- Developed RESTful APIs using Express.js and Flask.
+- Implemented automated API testing with Supertest.
+- Designed and optimized SQL databases.
+- Performed functional and integration testing.
+- Collaborated with cross-functional teams to deliver reliable software.
 
 ---
 
 ### UX/UI Designer | Beework
 
-**January 2026 — April 2026**
+**January 2026 – April 2026**
 
-- Redesigned the mobile and web application to improve user experience.
+- Redesigned the mobile and web application to improve usability and user experience.
 - Created user flows based on business requirements.
-- Designed wireframes and high-fidelity prototypes in Figma.
-- Improved interface consistency through reusable UI components.
-- Collaborated with developers to ensure accurate implementation of the designs.
+- Designed wireframes and high-fidelity interactive prototypes in Figma.
+- Built reusable UI components for consistency across the application.
+- Worked closely with developers to ensure accurate implementation.
 
 ---
 
@@ -111,9 +111,9 @@ UX/UI redesign project focused on improving usability and accessibility.
 
 ---
 
-### 🔧 REST API Projects
+### 🔐 REST API Development
 
-Developed scalable REST APIs using:
+Built scalable REST APIs using:
 
 - Node.js
 - Express.js
@@ -124,53 +124,31 @@ Developed scalable REST APIs using:
 
 ---
 
-## 📈 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chrisgm20&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chrisgm20&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
 ## 🔥 Contribution Streak
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=chrisgm20&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=chrisgm200&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-## 🏆 GitHub Trophies
+## 📈 Contribution Graph
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=chrisgm20&theme=tokyonight&no-frame=true&column=4"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=chrisgm200&theme=tokyo-night"/>
 
 </p>
 
 ---
 
-## 📊 Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chrisgm20&theme=tokyo-night"/>
-
-</p>
-
----
-
-## 📫 Connect with Me
+## 📫 Connect With Me
 
 <p>
 
-<a href="https://github.com/chrisgm20">
+<a href="https://github.com/chrisgm200">
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
@@ -180,22 +158,24 @@ Developed scalable REST APIs using:
 
 </p>
 
-**Email**
+📧 **Email**
 
-📧 christopher.garciam20@gmail.com
+christopher.garciam20@gmail.com
 
-**Location**
+📍 **Location**
 
-📍 Lima, Peru
+Lima, Peru
 
 ---
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=chrisgm20&label=Profile+Views&color=3B82F6&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=chrisgm200&label=Profile%20Views&color=3B82F6&style=for-the-badge"/>
 
 </p>
 
+---
+
 <h3 align="center">
-⭐ Thanks for visiting my profile ⭐
+⭐ Thanks for visiting my profile! ⭐
 </h3>
