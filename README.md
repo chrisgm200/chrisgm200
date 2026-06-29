@@ -92,12 +92,6 @@ Scalable REST APIs with JWT authentication, MVC architecture, and SQL databases.
 
 ## GitHub stats
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=chrisgm200&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chrisgm200&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-
-</div>
 
 <div align="center">
 
