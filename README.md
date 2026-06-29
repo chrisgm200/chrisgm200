@@ -96,10 +96,12 @@ Scalable REST APIs with JWT authentication, MVC architecture, and SQL databases.
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=chrisgm200&theme=tokyonight&hide_border=true"/>
-
 </div>
 
+
 ---
+## Contribution Graph
+<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=chrisgm200&theme=tokyo-night"/> </p>
 
 <div align="center">
 
